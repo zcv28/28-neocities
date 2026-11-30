@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rhyy</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
+<script src="guestbook.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">skip to content</a>
+<div class="wrap">
+
+<header class="top">
+  <p class="site-name"><a href="index.html">rhyy</a></p>
+  <nav aria-label="Main">
+    <ul class="nav">
+      <li><a href="index.html" aria-current="page">home</a></li>
+      <li><a href="setup.html">setup</a></li>
+      <li><a href="skins.html">osu! skins</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <h1 class="page-title">hi</h1>
+  <p class="lead">I'm rhyy, I play osu!, Val and VNs sometimes; I like homelabbing/selfhosting and cooking, and I also watch a lot of anime :D</p>
+
+  <section class="win" id="about">
+    <header class="win-title"><h2>about</h2></header>
+    <div class="win-body">
+      <p>I currently work (larp) at a big company.</p>
+      <p>Check out my <a href="setup.html">current setup</a> (peripherals, PC specs...) and consider playing my best friend's first <a href="https://sseiji.itch.io/life-is-your-own">game</a> &lt;3</p>
+    </div>
+  </section>
+
+  <section class="win" id="contacts">
+    <header class="win-title"><h2>contacts</h2></header>
+    <div class="win-body">
+      <dl class="props">
+        <dt>email</dt><dd>rhyy at disroot.org</dd>
+        <dt>discord</dt><dd><a href="https://discord.com/users/255317176469291008">rhyy</a></dd>
+        <dt>signal</dt><dd><code>pururin.01</code></dd>
+        <dt>osu!</dt><dd><a href="https://osu.ppy.sh/users/9374894">rhyy</a></dd>
+        <dt>youtube</dt><dd><a href="https://www.youtube.com/@rhyy28">rhyy28</a></dd>
+        <dt>listenbrainz</dt><dd><a href="https://listenbrainz.org/user/rhyy/">rhyy</a></dd>
+      </dl>
+      <p>I'm mainly active on Signal and Discord (looking for alternatives), but feel free to shoot me an e-mail if needed.</p>
+    </div>
+  </section>
+
+  <section class="win" id="guestbook">
+    <header class="win-title"><h2>guestbook</h2></header>
+    <div class="win-body">
+      <noscript><p>The guestbook needs JavaScript.</p></noscript>
+
+      <div id="gb" hidden>
+        <form class="form" id="gb-form" novalidate>
+          <div class="field">
+            <label for="gb-name">name</label>
+            <input id="gb-name" type="text" maxlength="40" placeholder="Anonymous" autocomplete="nickname">
+          </div>
+
+          <div class="field">
+            <label for="gb-message">message (required)</label>
+            <div class="tools" role="group" aria-label="Formatting">
+              <button class="tool" type="button" data-cmd="bold">bold</button>
+              <button class="tool" type="button" data-cmd="italic">italic</button>
+              <button class="tool" type="button" data-cmd="underline">underline</button>
+              <button class="tool" type="button" data-cmd="link">link</button>
+            </div>
+            <textarea id="gb-message" maxlength="2000" placeholder="Say something nice" aria-describedby="gb-message-error" required></textarea>
+            <p class="field-error" id="gb-message-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="gb-code">bot check</label>
+            <div class="captcha">
+              <canvas id="gb-captcha" width="150" height="46" role="img" aria-label="bot code"></canvas>
+              <button class="tool" type="button" id="gb-refresh">new code</button>
+            </div>
+            <input class="code-input" id="gb-code" type="text" maxlength="5" placeholder="enter code" autocomplete="off" spellcheck="false" aria-describedby="gb-code-error" required>
+            <p class="field-error" id="gb-code-error" aria-live="polite"></p>
+          </div>
+
+          <div class="hp" aria-hidden="true">
+            <input id="gb-website" type="text" name="website" autocomplete="off" tabindex="-1">
+          </div>
+
+          <button class="btn" id="gb-send" type="submit">send</button>
+          <p class="status" id="gb-status" role="status"></p>
+        </form>
+
+        <p class="muted" id="gb-note">loading messages...</p>
+        <ul class="entries" id="gb-entries"></ul>
+        <button class="tool" type="button" id="gb-more" hidden>show older messages</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+</div>
+</body>
+</html>
