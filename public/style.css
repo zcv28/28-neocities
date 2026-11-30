@@ -1,16 +1,16 @@
 :root {
   color-scheme: dark;
 
-  --bg: #15101c;
-  --surface: #1e1727;
-  --text: #f4ece5;
-  --muted: #b5a9bd;
-  --accent: #f4a83a;
-  --accent-2: #66dcec;
-  --on-accent: #15101c;
-  --border: #413250;
-  --marker: rgba(244, 168, 58, 0.2);
-  --crimson: #cc3d33;
+  --bg: #1f1719;
+  --surface: #2a1f24;
+  --text: #f6e6d4;
+  --muted: #c4adb4;
+  --accent: #f0c060;
+  --accent-2: #f08a68;
+  --on-accent: #1f1719;
+  --border: #4e3a44;
+  --marker: rgba(240, 192, 96, 0.2);
+  --crimson: #c03c48;
 
   --font-body: "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
